@@ -59,5 +59,5 @@
 
 <details><summary><b>🌱 2026-12-13 (Sun)</b></summary>
 
-- 
+- 외부 응답을 기다리는 연결이 많아지는 Spring Boot 서비스에서 블로킹 스레드 방식과 논블로킹 이벤트 루프 방식 중 무엇을 선택할지 연구함.
 </details>
